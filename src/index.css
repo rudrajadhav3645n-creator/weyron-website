@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Cinzel', serif;
+  color: #ffffff;
+  background: #080808;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.maintenance-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #080808;
+}
+
+.ambient-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 255, 0.045) 0%,
+    rgba(255, 255, 255, 0.012) 35%,
+    transparent 70%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.brand-logo {
+  display: block;
+  width: 220px;
+  max-width: 65vw;
+  height: auto;
+  object-fit: contain;
+}
+
+.maintenance-text {
+  margin-top: 42px;
+  color: #b8b1a5;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  line-height: 1.8;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .brand-logo {
+    width: 175px;
+  }
+
+  .maintenance-text {
+    margin-top: 32px;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+  }
+}
